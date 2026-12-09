@@ -1,0 +1,15 @@
+{
+  "name": "രാഹുൽ & സുമി — വിവാഹ ക്ഷണക്കത്ത്",
+  "short_name": "രാഹുൽ & സുമി",
+  "description": "2027 മാർച്ച് 20, ശനിയാഴ്ച · പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16271C",
+  "theme_color": "#16271C",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
