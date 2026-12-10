@@ -1806,7 +1806,11 @@ html[lang="ml"] .pw-eyebrow {
 html[lang="ml"] .pw-names-svg {
   --pw-sw: 2;
 }
+.hero-muhurtham__br{display:none}
 @media (max-width:600px){
+  .hero-muhurtham{line-height:1.45;padding-inline:16px}
+  .hero-muhurtham__sep{display:none}
+  .hero-muhurtham__br{display:block}
   html[lang="ml"] .pw-names-svg {
     --pw-sw: 2.5;
   }

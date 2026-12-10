@@ -43,7 +43,7 @@
     "location": {
       "@type": "Place",
       "name": "പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം (Puthuparamb Sree Bhagavathy Temple)",
-      "address": { "@type": "PostalAddress", "addressRegion": "Alappuzha, Kerala", "addressCountry": "IN" }
+      "address": { "@type": "PostalAddress", "streetAddress": "Thalavady, Kuttanad Taluk", "addressRegion": "Kerala", "addressCountry": "IN" }
     }
   }
   </script>
@@ -268,7 +268,7 @@
         <span class="hero-bless__en" style="color:#C1962F;font-weight:500;letter-spacing:.05em;">കുടുംബാംഗങ്ങളോടൊപ്പം</span>
       </p>
 
-      <p class="hero-muhurtham">വിവാഹ മുഹൂർത്തം &nbsp;&middot;&nbsp; <span data-bind="muhurthamShort">പകൽ 12:08 &ndash; 12:30 (അഭിജിത്ത് മുഹൂർത്തം)</span></p>
+      <p class="hero-muhurtham">വിവാഹ മുഹൂർത്തം<span class="hero-muhurtham__sep" aria-hidden="true"> &middot; </span><br class="hero-muhurtham__br"><span data-bind="muhurthamTime">പകൽ 12:08 &ndash; 12:30</span></p>
 
       <a class="scroll-indicator" href="#details" aria-label="വിവാഹ വിശദാംശങ്ങളിലേക്ക് താഴേക്ക് സ്ക്രോൾ ചെയ്യുക">
         <span class="scroll-indicator__word">താഴേക്ക്</span>
@@ -320,7 +320,7 @@
             <svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>
             <span class="fact-k">വിവാഹ വേദി</span>
             <span class="fact-v" data-bind="weddingVenue">പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം</span>
-            <span class="fact-s">മംഗളകർമ്മം</span>
+            <span class="fact-s" data-bind="weddingAddress">തലവടി, കുട്ടനാട് താലൂക്ക്, കേരളം</span>
           </li>
           <li class="fact reveal" data-delay="4">
             <svg class="ico" aria-hidden="true"><use href="#i-bell"></use></svg>
@@ -421,7 +421,7 @@
         <div class="couple-grid">
           <article class="person reveal" data-delay="1">
             <!-- <div class="portrait">
-              <img class="portrait-img" loading="lazy" decoding="async" src="assets/photos/groom.webp"
+              <img class="portrait-img" loading="lazy" decoding="async" src="assets/photos/groom.png"
                 width="284" height="380" alt="വരൻ രാഹുലിന്റെ ചിത്രം">
               <span class="portrait-ring" aria-hidden="true"></span>
             </div> -->
@@ -440,7 +440,7 @@
 
           <article class="person reveal" data-delay="2">
             <!-- <div class="portrait">
-              <img class="portrait-img" loading="lazy" decoding="async" src="assets/photos/bride.webp"
+              <img class="portrait-img" loading="lazy" decoding="async" src="assets/photos/bride.png"
                 width="240" height="320" alt="വധു സുമിയുടെ ചിത്രം">
               <span class="portrait-ring" aria-hidden="true"></span>
             </div> -->
@@ -549,12 +549,12 @@
             <div class="venue-body">
               <p class="venue-tag">വിവാഹ വേദി</p>
               <h3 class="venue-name" data-bind="weddingVenue">പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം</h3>
-              <p class="venue-addr">Puthuparamb Sree Bhagavathy Temple</p>
+              <p class="venue-addr" data-bind="weddingAddress">തലവടി, കുട്ടനാട് താലൂക്ക്, കേരളം</p>
               <p class="venue-when"><svg class="ico"><use href="#i-clock"></use></svg>
                 <span><span data-bind="weddingDateLong">2027 മാർച്ച് 20, ശനിയാഴ്ച</span> &middot; <span data-bind="muhurthamShort">പകൽ 12:08 &ndash; 12:30 (അഭിജിത്ത് മുഹൂർത്തം)</span></span></p>
               <div class="venue-actions">
                 <a class="btn btn--gold" target="_blank" rel="noopener" data-href="weddingMapUrl"
-                  href="https://www.google.com/maps/search/?api=1&amp;query=Puthuparamb%20Sree%20Bhagavathy%20Temple">
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Puthuparamb%20Sree%20Bhagavathy%20Temple%2C%20Thalavady%2C%20Kuttanad%20Taluk%2C%20Kerala%2C%20India">
                   <svg class="ico"><use href="#i-pin"></use></svg> ലൊക്കേഷൻ കാണുക</a>
               </div>
             </div>
@@ -642,7 +642,7 @@
               style="--rot:-2.6deg;--nudge-y:10px;--scale:0.98;--drift-delay:0.3s;">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="assets/photos/gallery-04.webp"
+                  <img loading="lazy" decoding="async" src="assets/photos/gallery-04.png"
                     data-placeholder="ചിത്രം 04" alt="രാഹുലും സുമിയും സ്നേഹനിമിഷം">
                 </div>
               </div>
@@ -721,6 +721,13 @@
           </p>
           <p class="gratitude-names"><span data-bind="groom">രാഹുൽ</span> &amp; <span data-bind="bride">സുമി</span></p>
           <p class="gratitude-date" data-bind="weddingDateLong">2027 മാർച്ച് 20, ശനിയാഴ്ച</p>
+          <div class="divider divider--light divider--sm" aria-hidden="true" style="margin-top:22px;">
+            <span class="divider-line"></span>
+            <svg class="ico" aria-hidden="true"><use href="#i-jasmine"></use></svg>
+            <span class="divider-line"></span>
+          </div>
+          <p class="gratitude-kicker" style="margin-top:8px;">സ്നേഹാദരങ്ങളോടെ</p>
+          <p class="gratitude-names" data-bind="compliments" style="font-size:clamp(16px,3.6vw,21px);margin-top:6px;">വർഷ, സുധി, ധ്യാൻ, നിവേദ്</p>
         </div>
 
       </div>

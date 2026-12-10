@@ -21,12 +21,13 @@
 
     muhurtham: 'പകൽ 12:08 മുതൽ 12:30 വരെ (അഭിജിത്ത് മുഹൂർത്തം)',
     muhurthamShort: 'പകൽ 12:08 \u2013 12:30 (അഭിജിത്ത് മുഹൂർത്തം)',
+    muhurthamTime: 'പകൽ 12:08 \u2013 12:30',
     yathraTime: 'ഉച്ചയ്ക്ക് 2:35 മുതൽ 2:50 വരെ',
     grihapraveshamTime: 'ഉച്ചയ്ക്ക് 3:10 മുതൽ 3:30 വരെ',
 
     weddingVenue: 'പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം',
-    weddingAddress: 'പുതുപ്പറമ്പ്',
-    weddingAddressLines: ['പുതുപ്പറമ്പ് ശ്രീ ഭഗവതി ക്ഷേത്രം'],
+    weddingAddress: 'തലവടി, കുട്ടനാട് താലൂക്ക്, കേരളം',
+    weddingAddressLines: ['തലവടി, കുട്ടനാട് താലൂക്ക്', 'കേരളം'],
 
     groomFather: 'റെജി',
     groomMother: 'ഷീബ',
@@ -46,6 +47,8 @@
     receptionAddress: 'എടത്വാ, കുട്ടനാട്, ആലപ്പുഴ',
     receptionAddressLines: ['പത്തിൽ വീട്ടിൽ, എടത്വാ', 'കുട്ടനാട്, ആലപ്പുഴ'],
 
+    compliments: 'വർഷ, സുധി, ധ്യാൻ, നിവേദ്',
+
     /* Paste exact Google Maps share links here when available.
        Empty → a Google Maps search link is generated automatically. */
     weddingMap: '',
@@ -56,7 +59,7 @@
     return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
   }
   weddingData.weddingMapUrl = weddingData.weddingMap ||
-    mapsSearch('Puthuparamb Sree Bhagavathy Temple');
+    mapsSearch('Puthuparamb Sree Bhagavathy Temple, Thalavady, Kuttanad Taluk, Kerala, India');
   weddingData.receptionMapUrl = weddingData.receptionMap ||
     mapsSearch('Edathua, Kuttanad, Alappuzha');
 
